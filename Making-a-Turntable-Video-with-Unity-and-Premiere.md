@@ -4,7 +4,7 @@ If you do not already have the project files, you can download a .zip of them fr
 
 Once you're inside the Unity Project, import your model by copying it to the "Assets" directory inside the Unity project directory. In the "Project" panel, locate your model and drag it on top of the 'Turntable' object in the "Hierarchy" panel.
 
-**drag_to_hierarchy**
+[[drag_to_hierarchy.gif]]
 
 Delete the sample object, 'TurntableSubject' from the Hierarchy. Ensure your model is selected in the Hierarchy, then set its position to [0,0,0] in the "Transform" component within the "Inspector" panel.
 
