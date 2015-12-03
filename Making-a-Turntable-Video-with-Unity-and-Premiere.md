@@ -2,6 +2,8 @@ If you do not already have the project files, you can download them from [this p
 
 ##Unity Set-Up and Image Sequence Rendering##
 
+To open the Unity project, run Unity, click 'Open Other' and select the 'SequenceCapture' folder within the UnityTurntableVideo directory. Alternatively, you can navigate to \UnityTurntableVideo\SequenceCapture\Assets and open the 'SuperTurntableFunTime' scene file. 
+
 Once you're inside the Unity Project, import your model by copying it to the "Assets" directory inside the Unity project directory. In the "Project" panel, locate your model and drag it on top of the 'Turntable' object in the "Hierarchy" panel.
 
 [[images/drag_to_hierarchy.gif]]
