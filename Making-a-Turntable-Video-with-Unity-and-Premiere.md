@@ -1,3 +1,5 @@
+If you do not already have the project files, you can download a .zip of them from [this page](https://github.com/iancarnation/Unity_Turntable_Video)
+
 - Inside Unity Project
 - Import your model (copy it to the Assets directory inside the Unity project's folder)
 - In the Project panel, locate your model and drag it on top of the Turntable object in the Hierarchy window
