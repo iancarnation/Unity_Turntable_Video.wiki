@@ -1,0 +1,71 @@
+- Inside Unity Project
+- Import your model (copy it to the Assets directory inside the Unity project's folder)
+- In the Project panel, locate your model and drag it on top of the Turntable object in the Hierarchy window
+**drag_to_hierarchy**
+- Delete the sample 'TurntableSubject' object from the Hierarchy
+- Ensure your model is selected in the Hierarchy, then set its position to (0,0,0) in the Transform component within the Inspector panel
+**move_to_origin**
+- If you cannot see your model, it is probably a little eensy baby because your measurement units in Maya differ from Unity's
+- You should be familiar with how to change this in Maya, because when you are working on assets for a game, all the art will need to be made at a consistent scale
+- However, if you want to get the quick fix, you can change the Import Settings for the model in Unity to scale it up
+- Select your model in the Project panel, then within the Inspector window, set the 'Scale Factor' value to 100 and click Apply at the bottom of the Import Settings section. It should be plenty big now, but try 1000 if it's still too small.
+**set_import_scale**
+- You may need to adjust your Camera position at this point.
+- Select the Main Camera object in the Hierarchy, then be sure you can see the Game panel
+- In the Inspector, hover the mouse over the 'Z' in the Position section of the Transform component. You should see two little arrows on either side of the cursor.
+- Click and drag to the left or right to dolly the camera backwards or forwards until your model is framed tastefully
+**adjust_camera**
+- Save your Scene.. File->Save Scene or Ctrl+S
+- Press the Play button up top to preview the rotation
+- While it is playing, you may adjust the rotation speed by selecting the Turntable object in the Hierarchy, then in the Inspector, adjust the 'Rotation Amount' value in the Rotate Around Y script component by click-dragging left and right on the 'Rotation Amount' text
+**adjust_rotation**
+- Remember your Rotation Amount value or copy it to the clipboard, then press the Play button again to stop the program
+- The value will have returned to its original number because Unity does not store values that are changed during Play mode
+- Enter or paste in your desired value then save your Scene again
+**save_value**
+- Before rendering, you need to ensure that the proper resolution is set, and that the images will be that full size
+- The resolution is set at the top left of the Game panel, you'll want to use a fixed 'Standalone' resolution so you can specifically set the output resolution of your images. The Standalone (1024x768) preset is probably fine, but you can make a new one by clicking the '+' button at the bottom of that resolution drop-down menu if desired
+- Once that is set, ensure the 'Maximize on Play' option is highlighted on the top right of the Game panel. This tells Unity to render the game at your full resolution, instead of scaling it down to fit among all the other panels in the workspace (this also assumes that your Unity window is large enough as well - make sure Unity is full-screen)
+**set_resolution**
+
+- Now to render your image sequence:
+- Press Play
+- Press the Space Bar to begin capturing
+- Press Space again to stop capturing
+- You may see the rotation slow down while capturing - no need to fear, we are simply slowing things down so we can capture our sequence at our desired frame rate as opposed to whatever frame rate Unity happens to be running at
+- You can continue to start and stop new sequence captures if you like, perhaps with different speed values.
+- Sequences will be stored in folders named 'CapturedSequence' within your Unity project directory
+- If you record multiple times, folder will be named 'CapturedSequence_1' '..Sequence_2' and so on
+**capture**
+
+- Convert Image Sequence to video using Premiere:
+- Create a new Project
+- In the New Project settings, give it a Name and Browse to your preferred Location to store the project. Don't worry about any of those other settings
+- Go to File->Import and navigate to your CapturedSequence folder
+- Select the first image of the sequence (the one with the lowest 'shot' number)
+- Check the box below for 'Image Sequence'
+**load_sequence**
+- In the Project panel (lower left) you should see your sequence as one item, named after the first file of the image sequence (you may rename it to something more sensible at this point if desired)
+- Right Click the item and select Modify->Interpret Footage, this opens the Modify Clip window
+- In the 'Frame Rate' section, select 'Assume this frame rate:' and set it to 24 (this is the default value in the capture script on the camera in Unity)
+- Click OK
+**interpret_footage**
+- Now Premiere is interpreting our clip at the same frame rate we captured at
+- Right Click the item again and select 'New Sequence From Clip'
+- Now you have a Premiere 'Sequence' that matches the format/size of your image sequence
+- With the Sequence panel selected (the thing with the timeline on the right side of the lower half), you can preview your video by pressing Space or pressing the play button in the preview window above
+**new_prem_sequence**
+- Assuming you don't need to do any more editing, go to File->Export->Media
+- In Export Settings, select the Format (H.264 is standard for web)
+- You may select a Preset as well if you are targeting a specific device or web player
+- Click the 'Output Name' to set the name and save location
+- Once that is set, click the Export button at the bottom, once it's done you'll return to the main Premiere window.
+- Remember to save your Premiere project!
+- If you end up making more carousel vids, I would recommend using the same Premiere project and just making new sequences as you go. That way you don't end up with a bunch of Premiere project folders laying around. Also, if you want to make a reel later, you have all your turntables in one place ready to go.
+
+
+
+
+
+
+
