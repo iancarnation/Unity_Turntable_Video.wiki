@@ -1,4 +1,4 @@
-If you do not already have the project files, [Click Here] to download them.
+If you do not already have the project files, [Click Here](https://github.com/iancarnation/Unity_Turntable_Video/archive/master.zip) to download them.
 
 ##Unity Set-Up and Image Sequence Rendering##
 
