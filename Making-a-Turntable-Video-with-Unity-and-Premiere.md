@@ -10,7 +10,7 @@ Delete the sample object, 'TurntableSubject' from the Hierarchy. Ensure your mod
 
 [[images/move_to_origin.gif]]
 
-If you cannot see your model, it is probably a little eensy baby because your measurement units in your modeling software differ from Unity's. You should be familiar with how to change this setting, because when you are working on assets for a game, all the art should be made at a consistent scale. However, if you want the quick fix, you can change the Import Settings for the model in Unity to scale it up.
+If you cannot see your model, it is probably a little eensy baby because your measurement units in your modeling software differ from Unity's. You should be familiar with how to change this setting because when you are working on assets for a game, all the art should be made at a consistent scale. If you want the quick fix, However, you can change the Import Settings for the model in Unity to scale it up.
 
 Select your model in the Project panel, then within the Inspector window, set the 'Scale Factor' value to 100 and click Apply at the bottom of the Import Settings section. It should be plenty big now, but try 1000 if it's still too small.
 
@@ -21,15 +21,15 @@ You may need to adjust your Camera position at this point. Select the 'Main Came
 [[images/adjust_camera.gif]]
 
 Save your Scene.. File->Save Scene or Ctrl+S, then press the Play button up top to preview the rotation. 
-While it is playing, you may adjust the rotation speed by selecting the Turntable object in the Hierarchy, then in the Inspector, adjust the 'Rotation Amount' value in the Rotate Around Y script component by click-dragging left and right on the 'Rotation Amount' text.
+While it is playing, you may adjust the rotation speed by selecting the Turntable object in the Hierarchy, then in the Inspector, adjust the 'Rotation Amount' value in the Rotate Around Y script component by editing the number manually, or click-dragging left and right on the 'Rotation Amount' text.
 
 [[images/adjust_rotation.gif]]
 
 Remember your Rotation Amount value or copy it to the clipboard, then press the Play button again to stop the program. The value will have returned to its original number because Unity does not store values that are changed during Play mode. Enter or paste in your desired value then save your Scene again.
 
-[[images/save_value]]
+[[images/save_value.gif]]
 
-Before rendering, you need to ensure that the proper resolution is set, the menu for this is at the top left of the Game panel. You'll want to use a fixed 'Standalone' resolution so you can specifically set the output resolution of your images. The Standalone (1024x768) preset is probably fine, but you can make a new one by clicking the '+' button at the bottom of that resolution drop-down menu if desired.
+Before rendering, you need to ensure that the proper resolution is set, the menu for this is at the top left of the Game panel. You'll want to use a fixed 'Standalone' resolution so you can specifically set the output resolution of your images. The "Standalone (1024x768)" preset is probably fine, but you can make a new one by clicking the '+' button at the bottom of that resolution drop-down menu if desired.
 
 Once that is set, ensure the 'Maximize on Play' option is highlighted on the top right of the Game panel. This tells Unity to render the game at your full resolution, instead of scaling it down to fit among all the other panels in the workspace (this also assumes that your Unity window is large enough as well - **make sure Unity is full-screen**)
 
@@ -40,7 +40,7 @@ Now to render your image sequence:
 - Press the Space Bar to begin capturing
 - Press Space again to stop capturing
 
-You may see the rotation slow down while capturing - don't panic! We are simply slowing things down so we can capture our sequence at our desired frame rate as opposed to whatever frame rate Unity happens to be running at.
+You may see the rotation slow down while capturing - don't panic! We are simply slowing things down so we can capture the sequence at our desired frame rate as opposed to whatever frame rate Unity happens to be running at.
 - You can continue to start and stop new sequence captures if you like, perhaps with different speed values.
 - Sequences will be stored in folders named 'CapturedSequence' within your Unity project directory
 - If you record multiple times, folder will be named 'CapturedSequence_1' '..Sequence_2' and so on
@@ -54,7 +54,8 @@ In the upper menu, go to File->Import and navigate to your 'CapturedSequence' fo
 
 [[images/load_sequence.gif]]
 
-In the "Project" panel (lower left) you should see your image sequence as one item, named after the first file of the image sequence (you may rename it to something more sensible at this point if desired). Right Click the item and select Modify->Interpret Footage. This opens the Modify Clip window. In the 'Frame Rate' section, select 'Assume this frame rate' and set it to 24 (this is the default value in the capture script on the camera in Unity). Click 'OK'. Now Premiere is interpreting our clip at the same frame rate we rendered our captures in Unity.
+In the "Project" panel (lower left) you should see your image sequence as one item, named after the first file of the image sequence (you may rename it to something more sensible at this point if desired). Right Click the item and select Modify->Interpret Footage. This opens the Modify Clip window.  
+In the 'Frame Rate' section, select 'Assume this frame rate' and set it to 24 (this is the default value in the capture script on the camera in Unity). Click 'OK'. Now Premiere is interpreting our clip at the same frame rate we rendered our captures in Unity.
 
 [[images/interpret_footage.gif]]
 
