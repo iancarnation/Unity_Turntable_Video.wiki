@@ -65,7 +65,7 @@ Right Click the item again and select 'New Sequence From Clip.' Now you have a P
 
 [[images/new_prem_sequence.gif]]
 
-Assuming you don't need to do any more editing, go to File->Export->Media. In Export Settings, select the 'Format' (H.264 is standard for web). You may select a 'Preset' as well if you are targeting a specific device or web player. Click the 'Output Name' to set the name and save location. Once that is set, click the 'Export' button at the bottom. Once it's done you'll return to the main Premiere window.
+Assuming you don't need to do any more editing, go to File->Export->Media. In Export Settings, select the 'Format' (H.264 is standard for web). You may select a 'Preset' as well if you are targeting a specific device or web player. Click the 'Output Name' to set the file name and save location. Once that is set, click the 'Export' button at the bottom. Once it's done you'll return to the main Premiere window.
 - Remember to save your Premiere project!
 - Note, if you end up making more carousel videos, I would recommend using the same Premiere project and just making new sequences as you go. That way you don't end up with a bunch of Premiere project folders lying around. Also, if you want to make a reel later, you have all your turntables in one place ready to go!
 
