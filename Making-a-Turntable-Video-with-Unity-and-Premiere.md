@@ -12,13 +12,13 @@ Ensure your model is selected in the Hierarchy, then navigate to the **Inspector
 
 [[images/move_to_origin.gif]]
 
-If you cannot see your model, it is probably a little eensy baby because the measurement units in your modeling software differ from Unity's. You should be familiar with how to change this setting because in production, all the art should be made at a consistent scale. If you want the quick fix, however, you can change the **Import Settings** for the model in Unity to scale it up.
+If you cannot see your model, it is probably a little eensy baby because the measurement units in your modeling software differ from Unity's. You should be familiar with how to change this setting because in production, all the art should be made at a consistent scale. If you want the quick fix, however, you can change the **Import Settings** for the model in Unity to scale it up. If you can see your model just fine, you can skip this step.
 
 Select your model in the Project panel, then within the Inspector panel, set the **Scale Factor** value to `100` and click **Apply** at the bottom of the Import Settings section. It should be plenty big now, but try `1000` if it's still too small.
 
 [[images/set_import_scale.gif]]
 
-You may need to adjust your camera position at this point. Select the **Main Camera** object in the Hierarchy, then be sure you can see the **Game** panel. In the Inspector, hover the mouse over the **Z** in the **Position** section of the Transform component. You should see two little arrows on either side of the cursor. Click and drag to the left or right to dolly the camera backwards or forwards until your model is framed tastefully.
+You may need to adjust your camera position at this point. Select the **Main Camera** object in the Hierarchy, then be sure you can see the **Game** panel (its tab is probably right next to the Scene tab in the center panel). In the Inspector, hover the mouse over the **Z** in the **Position** section of the Transform component. You should see two little arrows on either side of the cursor. Click and drag to the left or right to dolly the camera backwards or forwards until your model is framed tastefully.
 If the dolly isn't quite doing enough for you, check out [this quick tip from Unity](https://unity3d.com/learn/tutorials/modules/beginner/tips/movecamera) for setting a Camera's position.
 
 [[images/adjust_camera.gif]]
@@ -68,7 +68,7 @@ Right-click the item again and select **New Sequence From Clip**. Now you have a
 
 Assuming you don't need to do any more editing, go to **File->Export->Media**. In the **Export Settings**, select the **Format** for your video (H.264 is standard for web). You may select a **Preset** as well if you are targeting a specific device or web player. Click the **Output Name** to set the file name and save location. Once that is set, click the **Export** button at the bottom. Once it's done you'll return to the main Premiere window.
 - Remember to save your Premiere project!
-- Note, if you end up making more carousel videos, I would recommend using the same Premiere project and just making new sequences as you go. That way you don't end up with a bunch of Premiere project folders lying around. Also, if you want to make a reel later, you have all your turntables in one place ready to go!
+- Note, if you end up making more carousel videos, I would recommend using the same Premiere project and just making new sequences as you go. That way you don't end up with a bunch of Premiere project files lying around. Also, if you want to make a reel later, you'll have all your turntables in one place ready to go!
 
 
 
