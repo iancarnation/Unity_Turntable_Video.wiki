@@ -4,15 +4,15 @@ If you do not already have the project files, [Click Here](https://github.com/ia
 
 To open the Unity project, run Unity, click **Open Other** and select the **SequenceCapture** folder within the **UnityTurntableVideo** directory. Once the project is open, make sure our scene is loaded by double-clicking the **SuperTurntableFunTime** scene file located in the **Assets** directory, found in the **Project** panel (bottom left).
 
-Import your model by copying it to the Assets directory within the Unity project's directory. In the Project panel, locate your model and drag it on top of the **Turntable** object in the **Hierarchy** panel. Now, your model is in the Scene as a child of the Turntable object. You'll notice there is another child as well, named **TurntableSubject**. This is the multicolored cube in the Scene, go ahead and delete it now so it's not competing with your model for attention (you know how children get sometimes).
+Import your model by copying it to the Assets directory within the Unity project's directory. In the Project panel, locate your model and drag it on top of the **Turntable** object in the **Hierarchy** panel. Now your model is in the scene as a child of the Turntable object. You'll notice there is another child as well, named **TurntableSubject**. This is the multicolored cube in the scene, go ahead and delete it now so it's not competing with your model for attention (you know how children get sometimes).
 
 [[images/drag_to_hierarchy.gif]]
 
-Ensure your model is selected in the Hierarchy, then set its position to `[0,0,0]` in the **Transform** component within the **Inspector** panel.
+Ensure your model is selected in the Hierarchy, then navigate to the **Inspector** panel and locate the **Transform** component. Set the **Position** value to `[0,0,0]`.
 
 [[images/move_to_origin.gif]]
 
-If you cannot see your model, it is probably a little eensy baby because the measurement units in your modeling software differ from Unity's. You should be familiar with how to change this setting because in production, all the art should be made at a consistent scale. If you want the quick fix, However, you can change the **Import Settings** for the model in Unity to scale it up.
+If you cannot see your model, it is probably a little eensy baby because the measurement units in your modeling software differ from Unity's. You should be familiar with how to change this setting because in production, all the art should be made at a consistent scale. If you want the quick fix, however, you can change the **Import Settings** for the model in Unity to scale it up.
 
 Select your model in the Project panel, then within the Inspector panel, set the **Scale Factor** value to `100` and click **Apply** at the bottom of the Import Settings section. It should be plenty big now, but try `1000` if it's still too small.
 
@@ -53,7 +53,7 @@ You may see the rotation slow down while capturing - don't panic! We are simply 
 ##Converting an Image Sequence to Video using Premiere##
 Open Premiere and create a new project. In the New Project settings, give it a **Name** and **Browse** to your preferred **Location** to store the project. Don't worry about any of those other settings.
 
-In the upper menu, go to **File->Import** and navigate to your **CapturedSequence** folder. Select the first image of the sequence (the one with the lowest number). The **Image Sequence** box below should be check marked.
+In the upper menu, go to **File->Import** and navigate to your **CapturedSequence** folder. Select the first image of the sequence (the one with the lowest number). Make sure the **Image Sequence** box below is check-marked then click **Open**.
 
 [[images/load_sequence.gif]]
 
@@ -62,7 +62,7 @@ In the **Frame Rate** section, select **Assume this frame rate** and set it to `
 
 [[images/interpret_footage.gif]]
 
-Right-click the item again and select **New Sequence From Clip**. Now you have a Premiere "Sequence" that matches the format/size of your image sequence. With the **Sequence panel selected** (the area with the timeline on the right side of the lower half), you can preview your video by pressing Space or pressing the play button in the preview window above.
+Right-click the item again and select **New Sequence From Clip**. Now you have a Premiere "Sequence" that matches the format/size of your image sequence. With the **Sequence** panel selected (the area with the timeline on the right side of the lower half), you can preview your video by pressing Space or pressing the play button in the preview window above.
 
 [[images/new_prem_sequence.gif]]
 
