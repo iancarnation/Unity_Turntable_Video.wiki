@@ -2,7 +2,7 @@ If you do not already have the project files, [Click Here](https://github.com/ia
 
 If you have an existing project you'd like to add capture functionality to, the project's assets have been packaged into the 'SuperTurntableFunTimeCapture' Unity package file located in the root directory of the download.
 
-##Unity Set-Up and Image Sequence Rendering##
+## Unity Set-Up and Image Sequence Rendering
 
 To open the Unity project, run Unity, click **Open Other** and select the **SequenceCapture** folder within the **UnityTurntableVideo** directory. Once the project is open, make sure our scene is loaded by double-clicking the **SuperTurntableFunTime** scene file located in the **Assets** directory, found in the **Project** panel (bottom left).
 
